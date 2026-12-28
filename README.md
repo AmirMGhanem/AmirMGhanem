@@ -71,6 +71,8 @@ Currently building SaaS products and microSaas Globally
 
 **[Bringer](https://bringer.tech)** — live SaaS for restaurant digital menus. Full stack: FastAPI backend, PostgreSQL, S3-backed media, multi-tenant, Hebrew/Arabic/English.
 
+**[Body Explorer](https://bodyexplorer.net)** — free 3D human anatomy app for iPhone and iPad, live on the [App Store](https://apps.apple.com/app/id6823626044). Over 2,000 structures to tap, five organs to step inside, quiz games and flashcards, in 12 languages. Built with TypeScript, React, three.js, Capacitor and Swift, with the website on Cloudflare.
+
 ---
 
 ### 📊 Stats
